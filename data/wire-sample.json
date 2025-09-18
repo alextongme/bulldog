@@ -1,0 +1,84 @@
+{
+  "capturedFor": "local runs and tests, so neither needs the network",
+  "batches": [
+    {
+      "feed": "newsroom",
+      "items": [
+        {
+          "id": "nr-88412",
+          "title": "The Ferry & the Tunnel: A Harbor Town Picks",
+          "summary": "After eleven years of studies, two failed bond measures and a lawsuit that reached the state supreme court, the council settled the question in a single evening, and almost nobody in the room seemed happy about how it ended.",
+          "author": "By JANE OKONKWO",
+          "published": 1785192840,
+          "url": "https://newsroom.example.com/business/ferry-and-tunnel-vote"
+        },
+        {
+          "id": "nr-88415",
+          "title": "City Budget Passes After Six-Hour Session.",
+          "summary": "The final vote came just before midnight.",
+          "author": "Marcus Feld",
+          "published": 1785180120,
+          "url": "https://newsroom.example.com/us-news/city-budget-passes"
+        },
+        {
+          "id": "nr-88420",
+          "title": "\"We Were Ready,\" Says Ferry Operator",
+          "summary": "The operator had crews on standby for a decision that took another decade to arrive.",
+          "author": "jane okonkwo and DIEGO SALAS",
+          "published": 1785174000,
+          "url": "https://newsroom.example.com/culture/ferry-operator-ready"
+        }
+      ]
+    },
+    {
+      "feed": "syndicate-eu",
+      "items": [
+        {
+          "guid": "eu-2026-0728-14",
+          "headline": "City Budget Passes After Six-Hour Session",
+          "standfirst": "Councillors approved the package shortly before midnight.",
+          "byline": "M. Feld, R. Oyelaran",
+          "ts": 1785180300,
+          "link": "https://newsroom.example.com/us-news/city-budget-passes"
+        },
+        {
+          "guid": "eu-2026-0728-15",
+          "headline": "Rail Operator Names New Chief",
+          "standfirst": "The appointment ends a nine-month search.",
+          "byline": "Sofía Ruiz",
+          "ts": 1785165000,
+          "link": "https://syndicate.example.org/world-news/rail-operator-chief"
+        }
+      ]
+    },
+    {
+      "feed": "wirehouse",
+      "items": [
+        {
+          "ref": "wh-5591",
+          "hed": "An Unusually Quiet Season for Storm Chasers",
+          "sub": "Two of the busiest corridors have recorded nothing worth driving to since April.",
+          "writer": "TOMAS BRENNER",
+          "time": 1785157200,
+          "permalink": "https://wire.example.net/culture/quiet-season-storm-chasers"
+        },
+        {
+          "ref": "wh-5594",
+          "hed": "The Ferry & the Tunnel: A Harbor Town Picks",
+          "sub": "The council settled an eleven-year question in one evening.",
+          "writer": "wire staff",
+          "time": 1785192600,
+          "permalink": "https://newsroom.example.com/business/ferry-and-tunnel-vote"
+        },
+        {
+          "ref": "wh-5598",
+          "hed": "",
+          "sub": "Placeholder row the wire sends when an embargo has not lifted.",
+          "writer": "",
+          "time": 1785150000,
+          "permalink": "https://wire.example.net/business/embargoed"
+        }
+      ]
+    }
+  ]
+}
