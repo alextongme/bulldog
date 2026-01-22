@@ -1,9 +1,9 @@
 {
   "name": "dispatch-relay",
-  "version": "0.4.0",
+  "version": "0.9.0",
   "private": true,
   "type": "module",
-  "description": "Wire ingest for the syndication stack.",
+  "description": "Headline ingest and partner syndication.",
   "license": "MIT",
   "engines": {
     "node": ">=20"
@@ -14,6 +14,7 @@
   "scripts": {
     "test": "node --test",
     "ingest": "node bin/dr.js ingest",
+    "syndicate": "node bin/dr.js syndicate",
     "check": "node bin/dr.js check"
   }
 }

@@ -1,0 +1,80 @@
+{
+  "capturedFrom": "data/wire-sample.json, normalized",
+  "rows": [
+    {
+      "label": "nr-88412",
+      "input": {
+        "headline": "The Ferry & the Tunnel: A Harbor Town Picks",
+        "dek": "After eleven years of studies, two failed bond measures and a lawsuit that reached the state supreme court, the council settled the question in a single evening, and almost nobody in the room seemed happy about how it ended.",
+        "byline": "By JANE OKONKWO",
+        "kicker": "business"
+      },
+      "expected": {
+        "headline": "The Ferry & the Tunnel: A Harbor Town Picks",
+        "dek": "After eleven years of studies, two failed bond measures and a lawsuit that reached the state supreme court, the council settled the question in a single evening, and almost nobody…",
+        "byline": "By Jane Okonkwo",
+        "kicker": "Business"
+      }
+    },
+    {
+      "label": "nr-88415",
+      "input": {
+        "headline": "City Budget Passes After Six-Hour Session.",
+        "dek": "The final vote came just before midnight.",
+        "byline": "Marcus Feld",
+        "kicker": "us news"
+      },
+      "expected": {
+        "headline": "City Budget Passes After Six-Hour Session",
+        "dek": "The final vote came just before midnight.",
+        "byline": "By Marcus Feld",
+        "kicker": "U.S."
+      }
+    },
+    {
+      "label": "nr-88420",
+      "input": {
+        "headline": "\"We Were Ready,\" Says Ferry Operator",
+        "dek": "The operator had crews on standby for a decision that took another decade to arrive.",
+        "byline": "jane okonkwo and DIEGO SALAS",
+        "kicker": "culture"
+      },
+      "expected": {
+        "headline": "“We Were Ready,” Says Ferry Operator",
+        "dek": "The operator had crews on standby for a decision that took another decade to arrive.",
+        "byline": "By Jane Okonkwo and Diego Salas",
+        "kicker": "Culture"
+      }
+    },
+    {
+      "label": "eu-2026-0728-15",
+      "input": {
+        "headline": "Rail Operator Names New Chief",
+        "dek": "The appointment ends a nine-month search.",
+        "byline": "Sofía Ruiz",
+        "kicker": "world news"
+      },
+      "expected": {
+        "headline": "Rail Operator Names New Chief",
+        "dek": "The appointment ends a nine-month search.",
+        "byline": "By Sofía Ruiz",
+        "kicker": "World"
+      }
+    },
+    {
+      "label": "wh-5591",
+      "input": {
+        "headline": "An Unusually Quiet Season for Storm Chasers",
+        "dek": "Two of the busiest corridors have recorded nothing worth driving to since April.",
+        "byline": "TOMAS BRENNER",
+        "kicker": "culture"
+      },
+      "expected": {
+        "headline": "An Unusually Quiet Season for Storm Chasers",
+        "dek": "Two of the busiest corridors have recorded nothing worth driving to since April.",
+        "byline": "By Tomas Brenner",
+        "kicker": "Culture"
+      }
+    }
+  ]
+}
