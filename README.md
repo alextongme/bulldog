@@ -35,6 +35,7 @@ the tests run with no network.
 | Partner | Integration version |
 |---|---|
 | `ledger-group` | 3 |
+| `coastal-weekly` | 2 |
 | `harbor-press` | 1 |
 
 Older partners keep working because the outbound payload is projected down to their

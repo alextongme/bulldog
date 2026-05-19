@@ -11,6 +11,7 @@ const FIELDS_BY_VERSION = {
 
 export const PARTNERS = {
   'ledger-group': { version: 3 },
+  'coastal-weekly': { version: 2 },
   'harbor-press': { version: 1 },
 };
 

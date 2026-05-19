@@ -1,6 +1,6 @@
 {
   "name": "dispatch-relay",
-  "version": "0.9.0",
+  "version": "0.9.4",
   "private": true,
   "type": "module",
   "description": "Headline ingest and partner syndication.",
