@@ -45,7 +45,7 @@ export function toSlug(headline) {
   return kept.join('-') || 'untitled';
 }
 
-/** The key partners cache against, and the one that ends up in the permalink. */
+/** Slug plus source id. This is how a story is addressed downstream. */
 export function urlKey(record) {
   return `${toSlug(record.headline)}-${record.sourceId}`;
 }
