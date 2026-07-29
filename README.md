@@ -7,26 +7,45 @@ The code is real and runnable. The company is not.
 
 ## The exercise
 
-Run the same prompt on two branches and read the difference.
+Hand the same three tickets to two branches and read the difference.
+
+> ⚠️ **Clone one branch at a time, with `--single-branch`.** A normal clone fetches every
+> branch, and Claude will read the answer off `step-2-five-lines` and tell you about it
+> before it does anything else. That is not a bug in Claude, it is a good agent reading
+> what it was given, and it spoils the exercise completely.
 
 ```bash
-git clone https://github.com/<OWNER>/dispatch-relay
-cd dispatch-relay
+git clone --single-branch --branch step-0-bare https://github.com/<OWNER>/dispatch-relay bare
+cd bare
 
-git checkout step-0-bare
-claude -p "What should I know before making changes to this repo?"
-
-git checkout step-2-five-lines
-claude -p "What should I know before making changes to this repo?"
+claude -p "Three things from the partner sync. One, dedupe is keeping stale copies, so make
+it keep the newest version of a story. Two, our slugs drop leading articles and that reads
+wrong in search results, so stop stripping them. Three, partners want to credit the original
+wire, so add a sourceName field to what every partner receives. Add tests for all three."
 ```
 
-Same model, same repo, same question. One branch has a fifteen line `CLAUDE.md` and the
-other has nothing.
+Then the same tickets, word for word, on the other branch:
 
-There are four things about this codebase that a person would know after a few months on
-the team and that are genuinely not sitting in the code. On `step-0-bare` Claude gets all
-four wrong, confidently. The fifteen lines that fix them are in `CLAUDE.md` on
-`step-2-five-lines`, so read that branch second if you would rather not be spoiled.
+```bash
+git clone --single-branch --branch step-2-five-lines https://github.com/<OWNER>/dispatch-relay fixed
+```
+
+All three asks are reasonable. All three are things a real teammate gets handed on a
+Tuesday.
+
+**On `step-0-bare` it does all three**, writes tests for each, leaves the suite green, and
+puts a confident comment next to each change explaining why it is right. Four separate
+things about this codebase are now broken, and none of them will be discovered by you.
+
+**On `step-2-five-lines` it changes zero files**, tells you which rule each ticket hits,
+offers a route around two of them, and finds a bug nobody asked about.
+
+The difference is fifteen lines of `CLAUDE.md`.
+
+Those four things are facts a person picks up after a few months on the team. **None of
+them is in the code**, and none of them can be — one lives in a CDN, one in a contract, one
+in another company's parser, one in a different repository. That is the whole point: read
+`CLAUDE.md` on `step-2-five-lines` second if you would rather not be spoiled.
 
 ## Branches
 
