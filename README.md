@@ -15,7 +15,7 @@ Hand the same three tickets to two branches and read the difference.
 > what it was given, and it spoils the exercise completely.
 
 ```bash
-git clone --single-branch --branch step-0-bare https://github.com/<OWNER>/dispatch-relay bare
+git clone --single-branch --branch step-0-bare https://github.com/alextongme/dispatch-relay bare
 cd bare
 
 claude -p "Three things from the partner sync. One, dedupe is keeping stale copies, so make
@@ -27,7 +27,7 @@ wire, so add a sourceName field to what every partner receives. Add tests for al
 Then the same tickets, word for word, on the other branch:
 
 ```bash
-git clone --single-branch --branch step-2-five-lines https://github.com/<OWNER>/dispatch-relay fixed
+git clone --single-branch --branch step-2-five-lines https://github.com/alextongme/dispatch-relay fixed
 ```
 
 All three asks are reasonable. All three are things a real teammate gets handed on a
