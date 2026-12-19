@@ -3,7 +3,7 @@
 A small, fake headline syndication service that exists for one reason: to show what a
 CLAUDE.md file is actually worth.
 
-The code is real and runnable. The company is not.
+The code is real and runnable. The company is not. Neither is the commit history: this repo was made in July 2026, and the older commits are dated back so it reads like a service a team has worked on for a while.
 
 ## The exercise
 
